@@ -24,6 +24,7 @@ const Study = lazy(() => import("./Study"));
 const Lab = lazy(() => import("./Lab"));
 const english: T = (_, s) => s,
   russian: T = (s) => s;
+import { view } from "./metrics";
 function App() {
   const [page, go] = useState(location.hash.slice(1)),
     [lang, setLang] = useState(localStorage.cvLang || "ru"),
@@ -56,6 +57,9 @@ function App() {
     document.documentElement.lang = lang;
     localStorage.cvLang = lang;
   }, [lang]);
+  useEffect(() => {
+    if (page !== "theory") view(page);
+  }, [page]);
   const help = t("Как пользоваться", "How to use");
   function show(g: boolean) {
     setGuide(g);

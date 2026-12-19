@@ -1,6 +1,7 @@
 import { Equation } from "./TheoryFigures";
 import Reading from "./Reading";
-import { useState } from "react";
+import { view } from "./metrics";
+import { useEffect, useState } from "react";
 import { catalog, type T } from "./catalog";
 import { hmac } from "@noble/hashes/hmac";
 import { sha256 } from "@noble/hashes/sha256";
@@ -303,6 +304,9 @@ export default function Study({ page, t }: { page: string; t: T }) {
     [history, formula, detail] = materials(t)[i],
     items = catalog(t),
     attack = page === "attacks";
+  useEffect(() => {
+    view("theory", i);
+  }, [i]);
   return (
     <main className="wrap study theory">
       <h2>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://petr-vas.github.io/CryptoVisualizer/sitemap.xml
