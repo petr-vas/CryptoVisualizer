@@ -1,0 +1,433 @@
+.study.theory {
+  max-width: 1250px;
+  padding-top: 32px;
+}
+.theory .topics {
+  gap: 7px;
+  margin: 18px 0 24px;
+}
+.theory .topics button {
+  border: 1px solid #30334b;
+  background: #121424;
+  padding: 10px 16px;
+}
+.theory .topics button:hover {
+  border-color: #8559db;
+}
+.theory .topics button[aria-pressed="true"] {
+  background: #35225f;
+  color: #e3d2ff;
+  border-color: #9763ff;
+}
+.study.theory article {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+.chapterHead {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 26px;
+  align-items: center;
+  padding: 30px 36px;
+  border-radius: 20px;
+  background:
+    radial-gradient(ellipse at 80% 130%, #502d95aa, transparent 65%),
+    linear-gradient(120deg, #211b3c, #111323);
+  border: 1px solid #423460;
+}
+.chapterHead h3 {
+  font-size: clamp(32px, 3vw, 46px);
+  margin: 7px 0;
+}
+.chapterHead p {
+  margin: 0;
+  color: #d0d2e7;
+}
+.chapterHead small,
+.diagram small {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.025em;
+}
+.identity {
+  min-width: 0;
+  text-align: center;
+  padding: 18px;
+  background: #0b0c1a8c;
+  border: 1px solid #9970ff45;
+  border-radius: 14px;
+  color: #dac6ff;
+}
+.identity .mathline {
+  color: #fff;
+  font-size: clamp(17px, 1.55vw, 24px);
+  padding: 12px 0 4px;
+}
+.theory .reading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(245px, 26%);
+  gap: clamp(22px, 3vw, 48px);
+  margin: 25px 0;
+}
+.reading .pages {
+  grid-area: 1/1;
+  min-width: 0;
+}
+.reading .contents {
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 20px;
+  align-self: start;
+  padding: 22px 15px;
+  gap: 6px;
+  border: 1px solid #292c45;
+  border-radius: 16px;
+  background: #111322;
+}
+.contents strong {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 10px 13px;
+  font-weight: 600;
+}
+.contents strong svg {
+  color: #b88cff;
+}
+.reading .contents button {
+  color: #b1bad0;
+  font-size: 14px;
+  line-height: 1.42;
+  gap: 12px;
+  padding: 10px;
+  align-items: baseline;
+}
+.reading .contents button[aria-current],
+.reading .contents button:hover {
+  background: #292044;
+  color: #ede4ff;
+}
+.reading em {
+  font:
+    14px Consolas,
+    monospace;
+  color: #ac8bff;
+}
+.reading a.toLab {
+  justify-content: center;
+  margin: 14px 5px 0;
+  padding: 12px;
+  background: #763fe5;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+}
+.reading a.toLab:hover {
+  background: #8c54f7;
+}
+.diagram {
+  margin: 0;
+  border-radius: 16px;
+  background: #121424;
+  border: 1px solid #2b304b;
+  padding: 22px;
+}
+.diagram figcaption {
+  font-size: 19px;
+  font-weight: 650;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.diagram small {
+  color: #a7afc7;
+}
+.route {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 26px;
+  margin: 20px 0;
+}
+.route > div {
+  position: relative;
+  --tone: #b695ff;
+}
+.route > div:nth-child(2) {
+  --tone: #60cafa;
+}
+.route > div:nth-child(3) {
+  --tone: #ffc875;
+}
+.route > div:last-child {
+  --tone: #48e6b3;
+}
+.route button {
+  flex-direction: column;
+  gap: 7px;
+  padding: 15px 3px;
+  border: 1px solid #323952;
+  border-radius: 12px;
+  background: #191c30;
+  color: #c5cce0;
+  width: 100%;
+  height: 100%;
+  font-size: 13px;
+}
+.route button[aria-pressed="true"],
+.route button:hover {
+  border-color: var(--tone);
+  background: color-mix(in srgb, var(--tone) 12%, #121424);
+}
+.route button svg {
+  height: 25px;
+  width: 25px;
+  margin-bottom: 3px;
+}
+.route button b,
+.route button svg {
+  color: var(--tone);
+}
+.route button b {
+  font:
+    600 15px Consolas,
+    monospace;
+}
+.route .connector {
+  position: absolute;
+  width: 18px;
+  left: -22px;
+  top: calc(50% - 12px);
+  color: #727d9e;
+}
+.explain {
+  display: flex;
+  gap: 13px;
+  align-items: baseline;
+  font-size: 14px;
+  color: #c7cfe5;
+  line-height: 1.55;
+  min-height: 44px;
+}
+.explain b {
+  color: #b796ff;
+  font-family: monospace;
+}
+.takeaway {
+  margin: 20px 0 28px;
+  background: #102426;
+  border: 1px solid #265149;
+  border-radius: 14px;
+  display: flex;
+  gap: 14px;
+  padding: 17px 20px;
+  line-height: 1.6;
+  color: #d2e9e7;
+}
+.takeaway b,
+.takeaway svg {
+  display: block;
+  color: #62e1b5;
+}
+.reading h4 {
+  display: flex;
+  gap: 14px;
+  align-items: baseline;
+  font-family: "Manrope Variable", sans-serif;
+  font-weight: 700;
+  color: white;
+  border-top: 1px solid #25283a;
+  padding-top: 26px;
+  line-height: 1.3;
+}
+.reading h4 em {
+  background: #231b40;
+  padding: 6px 9px;
+  border-radius: 6px;
+}
+.reading p {
+  margin: 14px 0;
+  max-width: 80ch;
+}
+.reading p strong {
+  color: #ccb4ff;
+  font-weight: 600;
+}
+.workings,
+.sheet,
+.matrix {
+  margin: 22px 0;
+  background: #131629;
+  border: 1px solid #343454;
+  border-radius: 14px;
+  overflow: auto;
+}
+.workings {
+  padding: 10px 22px;
+  background: linear-gradient(110deg, #201c39, #131526);
+  border-color: #493771;
+}
+.mathline {
+  padding: 12px 0;
+  overflow: auto;
+  color: #f2efff;
+  font-size: 17px;
+}
+.mathline + .mathline {
+  border-top: 1px solid #af9de71c;
+}
+.workings .mathline:last-child {
+  color: #75e8c1;
+}
+.sheet table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+.sheet td,
+.sheet th {
+  text-align: left;
+  padding: 13px 16px;
+  border-bottom: 1px solid #292c44;
+}
+.sheet th {
+  background: #201c38;
+  color: #c8afff;
+  font-weight: 550;
+  font-size: 13px;
+}
+.sheet td:first-child {
+  font-weight: 550;
+  color: #e6e3ff;
+}
+.sheet td:last-child {
+  font-family: Consolas, monospace;
+  color: #76e4c2;
+  overflow-wrap: anywhere;
+  min-width: 95px;
+}
+.sheet tr:last-child td {
+  border: 0;
+}
+.sheet tr:hover {
+  background: #252740;
+}
+.matrix {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  padding: 14px;
+  max-width: 360px;
+}
+.matrix b {
+  padding: 10px;
+  text-align: center;
+  font:
+    18px Consolas,
+    monospace;
+  color: #cdb6ff;
+  background: #352557;
+  border-radius: 6px;
+}
+.matrix b[data-col="1"] {
+  color: #6bcdff;
+  background: #14324b;
+}
+.matrix b[data-col="2"] {
+  color: #83f5c2;
+  background: #163b35;
+}
+.matrix b[data-col="3"] {
+  color: #ffc579;
+  background: #403123;
+}
+@media (max-width: 940px) {
+  .theory .reading {
+    display: flex;
+    flex-direction: column;
+  }
+  .reading .contents {
+    position: static;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .contents strong,
+  .contents a {
+    grid-column: 1/-1;
+  }
+  .chapterHead {
+    padding: 24px;
+  }
+  .reading .contents button {
+    padding: 6px;
+  }
+  .theory .topics button {
+    padding: 8px 11px;
+  }
+}
+@media (max-width: 690px) {
+  .chapterHead {
+    grid-template-columns: 100%;
+    padding: 20px;
+    gap: 15px;
+  }
+  .route {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 12px;
+  }
+  .route > div:nth-child(3) .connector {
+    display: none;
+  }
+  .diagram {
+    padding: 14px;
+  }
+  .diagram figcaption {
+    font-size: 16px;
+  }
+  .diagram small {
+    font-size: 11px;
+  }
+  .route button {
+    font-size: 12px;
+  }
+  .route button b {
+    font-size: 13px;
+  }
+  .reading .contents {
+    display: flex;
+    gap: 2px;
+  }
+  .sheet td,
+  .sheet th {
+    font-size: 13px;
+    padding: 11px 9px;
+  }
+  .sheet td:last-child {
+    min-width: 74px;
+  }
+  .reading p {
+    font-size: 15px;
+  }
+  .workings {
+    padding: 6px 12px;
+  }
+  .mathline {
+    font-size: 15px;
+  }
+  .reading h4 {
+    gap: 9px;
+  }
+  .study.theory {
+    padding-top: 22px;
+  }
+  .takeaway {
+    padding: 14px;
+    font-size: 14px;
+  }
+  .theory .topics button {
+    font-size: 13px;
+  }
+}
